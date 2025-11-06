@@ -1,0 +1,114 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1x2y3z4"]
+
+[ext_resource type="Theme" path="res://default_theme.tres" id="1_default"]
+[ext_resource type="Theme" path="res://test_theme.tres" id="2_test"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TitleLabel" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "Theme Test UI"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 40)
+
+[node name="HSeparator" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="DefaultSectionLabel" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "PASTEL Theme (from project settings)"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 30)
+
+[node name="Button1" type="Button" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "Pastel Button"
+custom_minimum_size = Vector2(0, 50)
+
+[node name="PanelContainer1" type="PanelContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+
+[node name="Label1" type="Label" parent="ScrollContainer/VBoxContainer/PanelContainer1"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Pastel Panel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LineEdit1" type="LineEdit" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+placeholder_text = "Pastel Input Field"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="CheckBox1" type="CheckBox" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "Pastel Checkbox"
+custom_minimum_size = Vector2(0, 30)
+
+[node name="HSeparator2" type="HSeparator" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TestSectionLabel" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+text = "NEON Theme (explicitly applied)"
+horizontal_alignment = 1
+custom_minimum_size = Vector2(0, 30)
+
+[node name="TestThemeContainer" type="VBoxContainer" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_test")
+size_flags_horizontal = 3
+
+[node name="Button2" type="Button" parent="ScrollContainer/VBoxContainer/TestThemeContainer"]
+layout_mode = 2
+text = "Neon Button"
+custom_minimum_size = Vector2(0, 50)
+
+[node name="PanelContainer2" type="PanelContainer" parent="ScrollContainer/VBoxContainer/TestThemeContainer"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer/TestThemeContainer/PanelContainer2"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Neon Panel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LineEdit2" type="LineEdit" parent="ScrollContainer/VBoxContainer/TestThemeContainer"]
+layout_mode = 2
+placeholder_text = "Neon Input Field"
+custom_minimum_size = Vector2(0, 40)
+
+[node name="CheckBox2" type="CheckBox" parent="ScrollContainer/VBoxContainer/TestThemeContainer"]
+layout_mode = 2
+text = "Neon Checkbox"
+custom_minimum_size = Vector2(0, 30)

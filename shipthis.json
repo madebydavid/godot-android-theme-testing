@@ -1,0 +1,31 @@
+{
+  "ignoredFilesGlobs": [
+    ".git",
+    ".gitignore",
+    "shipthis.json",
+    "shipthis-*.zip",
+    ".godot/**",
+    ".nomedia",
+    ".import/**",
+    "export.cfg",
+    "export_credentials.cfg",
+    "*.translation",
+    ".mono/**",
+    "data_*/**",
+    "mono_crash.*.json"
+  ],
+  "project": {
+    "id": "426b4418-6827-4ca7-a13a-919942ca5f2c",
+    "name": "ThemeTest",
+    "details": {
+      "gameEngine": "godot",
+      "gameEngineVersion": "4.5",
+      "androidPackageName": "com.theme.testing"
+    },
+    "createdAt": "2025-11-06T20:36:15.849+00:00",
+    "updatedAt": "2025-11-06T20:47:45.258+00:00"
+  },
+  "shippedFilesGlobs": [
+    "**/*"
+  ]
+}
